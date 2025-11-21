@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cañasgps</title>
+<link rel="manifest" href="manifest.json">
+<link rel="stylesheet" href="style.css">
+<script>
+if ("serviceWorker" in navigator) {
+  navigator.serviceWorker.register("sw.js");
+}
+</script>
+</head>
+<body>
+  <h2>Cañasgps – Guardar Coordenadas en GPX</h2>
+  <button id="getPos">Obtener coordenadas</button>
+  <div id="coords">Sin coordenadas…</div>
+  <button id="addWp" disabled>Agregar Waypoint</button>
+  <button id="addTrack" disabled>Agregar al Track</button>
+  <button id="download">Descargar GPX</button>
+  <button id="reset">Limpiar GPX</button>
+  <h3>Registro</h3>
+  <div id="log"></div>
+<script src="gpx.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
